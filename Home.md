@@ -7,13 +7,12 @@
 ## Clone the Repository
 Download the project files by cloning the repository from GitHub.
 ```
-git lfs install
 git clone https://github.com/EmbersGames/MurkyDiversMod.git
 ```
 ## Mod setup
 Use mod_setup.py, to setup the mod and your development environment:
 ```
-py ./mod_setup.py setup-mod -n “MyModName” -c "CreatorName" -v "1.0"
+py ./mod_setup.py setup-mod -n “My Mod Name” -c "CreatorName" -v "1.0"
 py ./mod_setup.py set-env -m “Path/To/Murky/Divers/Install” -u "Path/To/UE5.3/"
 ```
 -m (Murky Divers Path): This should point to the main install folder of Murky Divers, typically: `C:\Program Files (x86)\Steam\steamapps\common\Murky Divers`
@@ -29,6 +28,13 @@ This will ensure the environment is set up correctly for you to develop and pack
 If you're looking for available tools and their usage, you can run:
 ```
 py ./mod_setup.py -h
+```
+## Downloading Murky Divers' 3D assets
+
+If you want to modify 3D assets in Murky Divers, you can download the source rigs, exported animations and skeletal meshes using this command:
+
+```
+py ./mod_setup.py download-assets
 ```
 
 # Setup your Editor
