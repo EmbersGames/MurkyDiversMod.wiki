@@ -45,17 +45,6 @@ For example, in the *Open Asset* menu (`Ctrl + P`):
 
 ![Ctrl + P content plugin](https://i.imgur.com/8xwGXw4.png)
 
-## Asset Referencing Policy
-
-To allow your mod to access the proxy assets located in `MurkyDiversMod/Content/`, you need to configure the *Asset Referencing Policy*. The project already includes a pre-configuration, so you only need to update it with your mod's name and path.
-
-1. Open `Project Settings > Game > Asset Referencing Policy > Project Plugins > Additional Rules`, and go to index[1].
-2. Display Name: Enter the name of your mod (e.g., `“MyModName”`).
-3. Plugin Path Prefix: Replace this with your mod name, including a leading and trailing slash (e.g., `“/MyModName/”`).
-4. Verify that proxy is in the list below.
-
-![Add proxy](https://i.imgur.com/mgev0Is.png)
-
 # Getting Started with Mod Creation
 
 Keep in mind that you should only work within the `MD_Mod_Plugin_Content` folder. The project already contains examples of modified functionality.
