@@ -37,6 +37,8 @@ If you want to modify 3D assets in Murky Divers, you can download the source rig
 py ./mod_setup.py download-assets
 ```
 
+Once complete, you can find all the assets in the `External` folder.
+
 # Setup your Editor
 
 Since all assets of your mod must be in the `[ModName]` plugin, it is recommended to enable the display of plugin assets in the Content Browser. This makes it easier to access the necessary files.
