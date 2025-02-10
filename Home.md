@@ -3,7 +3,7 @@
 * Unreal Engine 5.3 installed on your system.
 * Python 3.x installed on your system.
 * Git LFS (Large File Storage) installed, which is required for handling large binary assets. To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools.
-* To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools. For guidance, you can refer to [Setting Up Visual Studio Development Environment](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.3).
+* To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools. For guidance, you can refer to [Setting Up Visual Studio Development Environment](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.3). [Wiki-Visual Studio Installer](https://github.com/EmbersGames/MurkyDiversMod/wiki/Visual-Studio-2022-Setup-for-Unreal-Engine-Projects)
 ## Clone the Repository
 Download the project files by cloning the repository from GitHub.
 ```
