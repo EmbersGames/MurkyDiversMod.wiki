@@ -1,4 +1,3 @@
-# Visual Studio 2022 Setup for Unreal Engine Projects
 
 This short guide explains the checkboxes you need to select in the Visual Studio Installer for compiling Unreal Engine projects.
 
@@ -11,7 +10,7 @@ These workloads install the core C++ compiler, libraries, and Unreal Engine tool
 
 ## Individual Components
 
-Go to the **Individual Components** tab and make sure to check the following:
+In the **Individual Components** tab (under *Compilers, build tools, and runtimes*), make sure to check the following:
 
 - **MSVC v143 - VS 2022 C++ x64/x86 Build Tools (14.32–17.2)**
 - **MSVC v143 - VS 2022 C++ x64/x86 Build Tools (latest version)**
