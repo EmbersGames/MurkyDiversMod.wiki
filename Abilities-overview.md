@@ -24,14 +24,8 @@ and cancel it if needed with
 
 > `CancelAbility`
 
-
-When creating a new AMC, you’ll need to add the class into any of these lists inside the BP_PlayerCharacter
-- Ability Manager Classes Support
-- Ability Manager Classes Moveset
-- Ability Manager Classes Cheat
-- Ability Manager Classes Items
-- Ability Manager Classes Stun
-Note that if you have several AMCs that use the same Input Action node, the order of the class in the list will define the ordering of the execution : first of the list will trigger and consume the input.
+When creating a new AMC, you’ll need to add it using the `AddAMC` function on the `BP_PlayerCharacter`.
+Check the **BP Graph Abilities** section in `BP_Mod_InitGame` for an example of its implementation.
 
 
 The abilities are child classes of **BP_Phare_Player_GameplayAbility_Base**, prefixed with 
