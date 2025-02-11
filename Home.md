@@ -11,8 +11,14 @@ git clone https://github.com/EmbersGames/MurkyDiversMod.git
 ```
 ## Mod setup
 Use mod_setup.py, to setup the mod and your development environment:
+You need to run these commands **as an administrator** and with **Unreal closed**.
 ```
 py ./mod_setup.py setup-mod -n “My Mod Name” -c "CreatorName" -v "1.0"
+```
+Please check that you have a folder with your mod's name inside the Plugins directory. If not, it means the setup-mod process did not work correctly.
+
+
+```
 py ./mod_setup.py set-env -m “Path/To/Murky/Divers/Install” -u "Path/To/UE5.3/"
 ```
 -m (Murky Divers Path): This should point to the main install folder of Murky Divers, typically: `C:\Program Files (x86)\Steam\steamapps\common\Murky Divers`
