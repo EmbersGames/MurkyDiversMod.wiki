@@ -4,6 +4,7 @@ This short guide explains the checkboxes you need to select in the Visual Studio
 ## Required Workloads
 
 - **Desktop development with C++**
+- **Desktop development .NET**
 - **Game development with C++**
 
 These workloads install the core C++ compiler, libraries, and Unreal Engine tools.
