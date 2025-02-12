@@ -8,6 +8,11 @@ This guide explains how to upload a mod to the Steam Workshop using [SteamWorksh
 3. **Open** the file `steam_appid.txt` and **replace** its content with only:
 ```2963880```
 
+### **Accept the Steam Workshop Legal Agreement**:  
+Go to this page:  
+[Steam Workshop Legal Agreement](https://steamcommunity.com/workshop/workshoplegalagreement/)  
+You must read and accept these terms before you can publish any items on the Steam Workshop.
+
 
 ## 2. Organize Your Mod Files
 
