@@ -4,11 +4,11 @@
 * Python 3.x installed on your system.
 * Git LFS (Large File Storage) installed, which is required for handling large binary assets. To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools.
 * To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools. For guidance, you can refer to [Setting Up Visual Studio Development Environment](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.3). [Wiki-Visual Studio Installer](https://github.com/EmbersGames/MurkyDiversMod/wiki/Visual-Studio-2022-Setup-for-Unreal-Engine-Projects)
-* To create the necessarry compile file, right clic on the '.uproject' and 'Generate Visual Studio Porject File'
+* To create the necessarry compile file, right clic on the `.uproject` and `Generate Visual Studio Porject File`
 
 ![generate project file](https://i.imgur.com/77167tE.png)
 
-* Ounce generated, open "MurkyDiversMod.sln" in visual studio. Ounce open, clic the green arrow at the top to compile and launch unreal.
+* Ounce generated, open `MurkyDiversMod.sln` in visual studio. Ounce open, clic the green arrow at the top to compile and launch unreal.
 
 
 ## Clone the Repository
@@ -20,7 +20,7 @@ git clone https://github.com/EmbersGames/MurkyDiversMod.git
 Use mod_setup.py, to setup the mod and your development environment:
 You need to run these commands **as an administrator** and with **Unreal closed**.
 
-For easy access, right clic in the root folder, where the '.uproject' sit and open the terminal from there. Every command are now going to be launched from the correct folder.
+For easy access, right clic in the root folder, where the `.uproject` sit and open the terminal from there. Every command are now going to be launched from the correct folder.
 ```
 py ./mod_setup.py setup-mod -n “My Mod Name” -c "CreatorName" -v "1.0"
 ```
