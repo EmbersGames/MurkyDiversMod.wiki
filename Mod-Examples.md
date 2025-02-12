@@ -47,6 +47,11 @@ In this object implementing `BPI_DispenserSystemModifier`, there are two interfa
 In the example, the entry `EmptyItem5` is replaced with our item. 
 
 ![Branch](https://i.imgur.com/T6AQUU2.png)
+- Mesh: mesh in the dispenser to visualize the item. 
+- Scale and Offset: for the mesh placement in the dispenser. 
+- Code: to tap on the dispenser to get the item, check if it is not already used in the game.
+- Class: class of your new item. 
+- Category: where on the dispenser the item will be. IsEmptySlot: false.
 
 It is possible to add new entries using `DispenserSystem_Modifier_GetAdditionalDispenserRows`, but they will not appear in the dispenser as they are not linked to a page. However, they can still be purchased by entering their code.
 
@@ -119,5 +124,11 @@ This example demonstrates how to introduce a new player costume to the costume s
 As with other system modifiers (e.g., [Creating a New Item](#creating-a-new-item)), an object (`BP_CostumeSystemModifier`) is created within `BP_Mod_InitGame` and implements the `BPI_CostumeSystemModifier` interface. This system allows modifying existing costume entries or adding entirely new ones. Parameters such as unlock conditions, visibility settings, and notification texts define how the costume appears and behaves in the game.
 
 ![costume sctruct](https://i.imgur.com/Mg325mP.png)
+- If you want to add a new costume, use the function GetAdditionnalCostumeRows. 
+- EquippedTag: tag added when the costume is equipped on the player. 
+- UnlockedTag: tag on the player when they have completed the costume condition. Condition text: printed on the costume station. 
+- Unlock notif text: printed on the HUD when the costume is unlocked. 
+- isHidden: costume and condition are blurred. 
+- ShouldBeShown: is printed in the costume station. 
 
 [Next Page](https://github.com/EmbersGames/MurkyDiversMod/wiki/GAS-Utility)
