@@ -12,6 +12,8 @@ git clone https://github.com/EmbersGames/MurkyDiversMod.git
 ## Mod setup
 Use mod_setup.py, to setup the mod and your development environment:
 You need to run these commands **as an administrator** and with **Unreal closed**.
+
+For easy access, right clic in the root folder, where the '.uproject' sit and open the terminal from there. Every command are now going to be launched from the correct folder.
 ```
 py ./mod_setup.py setup-mod -n “My Mod Name” -c "CreatorName" -v "1.0"
 ```
