@@ -38,7 +38,7 @@ Open the `.workshop.json` file (now renamed to your mod’s name). You will need
 - **Modify the title** to your mod’s public name.
 - **Update the description** to a clear and concise summary of what your mod does.
 - **Add or update tags** (depending on which tags you need to use). 
-
+### Tag List :
 - Item
 - Creature
 - System
