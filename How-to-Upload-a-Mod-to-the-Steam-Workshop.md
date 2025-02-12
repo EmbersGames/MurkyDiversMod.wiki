@@ -39,7 +39,20 @@ Open the `.workshop.json` file (now renamed to your mod’s name). You will need
 - **Update the description** to a clear and concise summary of what your mod does.
 - **Add or update tags** (depending on which tags you need to use). 
 
-> **Note:** A list of valid tags is expected to come soon.
+- Item
+- Creature
+- System
+- Character
+- Interface
+- Submarine
+- Expedition site
+- Art
+- Environment
+- Accessibility
+- Audio
+- Optimization
+- Language
+- Cheats
 
 ## 5. Launch SteamWorkshopUploader
 
