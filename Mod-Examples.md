@@ -125,18 +125,18 @@ As with other system modifiers (e.g., [Creating a New Item](#creating-a-new-item
 
 Inside the `BP_CostumeSystemModifier`, in the 'Costume System Modifier Get Additionnal Costume Rows', you can add of change the existing 'Make Struct_Costume' to define the properties of this new costume. 
 
-For the costume to be visible and behave correctly, you need to create a gameplay tag only for your own skin. On the 'EquippedTag', clic the drop down arrow of the 'Costume' category and add a Sub Tag.
+For the costume to be visible and behave correctly, you need to create a gameplay tag only for your own skin. On the `EquippedTag`, clic the drop down arrow of the `Costume` category and add a Sub Tag.
 ![Addind a tag](https://i.imgur.com/5qCqswV.png)
 
-Now name the tag with a unique naming and it should always end with '.IsEquipped'. An exemple would be 'Costume.HatsuneMikuSkin.IsEquipped'.
+Now name the tag with a unique naming and it should always end with `.IsEquipped`. An exemple would be `Costume.HatsuneMikuSkin.IsEquipped`.
 ![Addind a tag](https://i.imgur.com/rJSaUa7.png)
 
-For the UnlockTag, to allow every player to acces the skin from the start, set it to 'Player.Identify'. If you wish to set a condition to its accessibility, create a tag that you can control in your code. It should always end with '.IsUnlocked'. An exemple would be 'Costume.HatsuneMikuSkin.IsUnlocked'.
+For the UnlockTag, to allow every player to acces the skin from the start, set it to `Player.Identify`. If you wish to set a condition to its accessibility, create a tag that you can control in your code. It should always end with `.IsUnlocked`. An exemple would be `Costume.HatsuneMikuSkin.IsUnlocked`.
 
 
 ![costume sctruct](https://i.imgur.com/Mg325mP.png)
 
-The 'Make Struct_Costume' is composed of :
+The `Make Struct_Costume` is composed of :
 - EquippedTag: tag added when the costume is equipped on the player. 
 - UnlockedTag: tag on the player when they have completed the costume condition. Condition text: printed on the costume station. 
 - Unlock notif text: printed on the HUD when the costume is unlocked. 
