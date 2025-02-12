@@ -100,8 +100,8 @@ When you need to build your mod, open the project launcher.
 
 Use the provided custom launch profiles:
 
-- `Game`: builds the `Game/Content` files and create the initial game's `.pak`. This needs to be done at least once, and is only required if you happen to modify content in the `Game/Content`
-- `Mod`: builds the `Plugins` files and creates the mod's `.pak`. Most of the time, it's the only profile you build when developing your mod.
+- `Game`: builds the `Game/Content` files and create the initial game's `.pak`. This needs to be done at least once. If you modify content in the `Game/Content` it will need to be rebuild. When encountering build error in the build of `Mod` it is probably the cause. 
+- `Mod`: builds the `Plugins` files and creates the mod's `.pak`. If the `Game`is already build, you only need to build this one.
 
 ![launch profiles](https://i.imgur.com/DV9LmvC.png)
 
