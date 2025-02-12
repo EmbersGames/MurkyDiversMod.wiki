@@ -124,7 +124,7 @@ This example demonstrates how to introduce a new player costume to the costume s
 As with other system modifiers (e.g., [Creating a New Item](#creating-a-new-item)), an object (`BP_CostumeSystemModifier`) is created within `BP_Mod_InitGame` and implements the `BPI_CostumeSystemModifier` interface. This system allows modifying existing costume entries or adding entirely new ones. Parameters such as unlock conditions, visibility settings, and notification texts define how the costume appears and behaves in the game.
 
 ![costume sctruct](https://i.imgur.com/Mg325mP.png)
-- If you want to add a new costume, use the function GetAdditionnalCostumeRows. 
+If you want to add a new costume, use the function GetAdditionnalCostumeRows. 
 - EquippedTag: tag added when the costume is equipped on the player. 
 - UnlockedTag: tag on the player when they have completed the costume condition. Condition text: printed on the costume station. 
 - Unlock notif text: printed on the HUD when the costume is unlocked. 
