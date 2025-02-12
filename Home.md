@@ -8,7 +8,7 @@
 
 ![generate project file](https://i.imgur.com/77167tE.png)
 
-* Ounce generated, open `MurkyDiversMod.sln` in visual studio. Ounce open, clic the green arrow at the top to compile and launch unreal.
+* Once generated, open `MurkyDiversMod.sln` in visual studio. Once open, clic the green arrow at the top to compile and launch unreal.
 
 
 ## Clone the Repository
