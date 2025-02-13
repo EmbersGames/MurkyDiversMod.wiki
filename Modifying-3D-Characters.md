@@ -26,7 +26,7 @@ When importing the meshes, be sure to set the skeleton to the SK_Player_Base and
 
 ![shrek fps](https://i.imgur.com/nn33jdf.png)
 
-for the rest of the configuration and addition of the costumes to the list in the laundry machine, check this section  (e.g., [Adding a New Costume](#Adding-a-New-Costume)), 
+for the rest of the configuration and addition of the costumes to the list in the laundry machine, check the section  ([Adding a New Costume](Mod-Examples#Adding-a-New-Costume)), 
 
 
 # Useful Information
