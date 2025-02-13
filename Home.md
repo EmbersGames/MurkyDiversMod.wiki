@@ -9,7 +9,7 @@
 ![generate project file](https://i.imgur.com/ZWc1m1D.png)
 
 * Once generated, open `MurkyDiversMod.sln` in visual studio. Once open, clic the green arrow at the top to compile and launch unreal.
-  * _We noticed some compile error if Visual Studio is not set to English_
+> **Note:** We noticed some compile error if Visual Studio is not set to English_
 
 
 ## Clone the Repository
