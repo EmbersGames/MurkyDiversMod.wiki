@@ -1,5 +1,6 @@
 # Summary
-* ### [Getting started][gettingstarted]
+* ### [Installing Existing Mods][InstallMods]
+* ### [Mod creation - Getting started][gettingstarted]
 * ### [Mod examples][examples]
 * ### [GAS Utility][gasutility]
 * ### [Gameplay tags usage][gameplaytags]
@@ -8,6 +9,8 @@
 * ### [Modifying 3D Characters][characters]
 * ### [Upload to Steam Workshop][UploadSteamWorkshop]
 
+
+[InstallMods]: https://github.com/EmbersGames/MurkyDiversMod/wiki/Install-existing-Mods
 [abilities]: https://github.com/EmbersGames/MurkyDiversMod/wiki/Abilities-overview
 [advanced]: https://github.com/EmbersGames/MurkyDiversMod/wiki/Advanced-Topics-%E2%80%90-Packaging-&-Asset-Filtering
 [gameplaytags]: https://github.com/EmbersGames/MurkyDiversMod/wiki/Gameplay-Tags
@@ -16,3 +19,4 @@
 [examples]: https://github.com/EmbersGames/MurkyDiversMod/wiki/Mod-Examples
 [gettingstarted]: https://github.com/EmbersGames/MurkyDiversMod/wiki#getting-started
 [UploadSteamWorkshop]: https://github.com/EmbersGames/MurkyDiversMod/wiki/How-to-Upload-a-Mod-to-the-Steam-Workshop
+
