@@ -9,7 +9,7 @@
 ![generate project file](https://i.imgur.com/ZWc1m1D.png)
 
 * Once generated, open `MurkyDiversMod.sln` in visual studio. Once open, clic the green arrow at the top to compile and launch unreal.
-> **Note:** We noticed some compile error if Visual Studio is not set to English_
+> **Note:** We noticed some compile error if Visual Studio is not set to English
 
 
 ## Clone the Repository
@@ -21,10 +21,12 @@ git clone https://github.com/EmbersGames/MurkyDiversMod.git
 Use mod_setup.py, to setup the mod and your development environment:
 You need to run these commands **as an administrator** and with **Unreal closed**.
 
-For easy access, right clic in the root folder, where the `.uproject` sit and open the terminal from there. Every command are now going to be launched from the correct folder.
+> **Note:** For easy access, right clic in the root folder, where the `.uproject` sit and open the terminal from there. Every command are now going to be launched from the correct folder.
 ```
 py ./mod_setup.py setup-mod -n “My Mod Name” -c "CreatorName" -v "1.0"
 ```
+> **WARNING:** renaming while working on the mod can create internal folder conflict and prevent the mod from working, be sure to name your mod properly from the get go.
+
 Please check that you have a folder with your mod's name inside the Plugins directory. If not, it means the setup-mod process did not work correctly.
 
 
