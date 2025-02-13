@@ -25,6 +25,7 @@ You must read and accept these terms before you can publish any items on the Ste
   - Your `.pak` file
   - Your `.umod` file
 
+
 ## 3. Update the Image and JSON
 
 1. **Change `example.png`** to an image that represents your mod. You can rename your image to the mod’s name (e.g., `MyMod.png`).
@@ -38,6 +39,17 @@ Open the `.workshop.json` file (now renamed to your mod’s name). You will need
 - **Modify the title** to your mod’s public name.
 - **Update the description** to a clear and concise summary of what your mod does.
 - **Add or update tags** (depending on which tags you need to use). 
+
+
+### The final folder structure must look like :
+- `WorkshopContent`
+  - `MyModNameFolder`
+    - `MyModNameFolder`
+      - `MyModName.pak`
+      - `MyModName.umod`
+  - `MyModName.png`
+  - `MyModName.workshop.json`
+
 ### Tag List :
 - Item
 - Creature
@@ -54,6 +66,8 @@ Open the `.workshop.json` file (now renamed to your mod’s name). You will need
 - Language
 - Cheats
 
+
+
 ## 5. Launch SteamWorkshopUploader
 
 > **Note:** You must be logged into the Steam client (Steam application) for the upload process to work.
@@ -63,6 +77,8 @@ Open the `.workshop.json` file (now renamed to your mod’s name). You will need
 3. **Choose** the visibility setting you prefer (Public, Friends-Only, Private, etc.).
 4. Optionally, **enter a change note** to inform your subscribers of what changed in this version.
 5. When you’re ready, **click on the “Submit” button** to upload your mod to the Steam Workshop.
+
+> **Note:** the steam workshop app can sometime bug and you need to submit multiple time the mod to be actually submitted. If you see your mod being grayed out on steam workshop, that is probably the reason. 
 
 ## 6. Verify on Steam Workshop
 
