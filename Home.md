@@ -62,6 +62,7 @@ Once complete, you can find all the assets in the `External` folder.
 Since all assets of your mod must be in the `[ModName]` plugin, it is recommended to enable the display of plugin assets in the Content Browser. This makes it easier to access the necessary files.
 
 For example, in the *Open Asset* menu (`Ctrl + P`):
+> **Note:** Keep in mind that every unreal panel act separatly, enabling the visibility of the plugin content need to be done in evey content browser panel. Enabling it in the `Open Asset` as shown next won't show it in the `Content Browser`.
 
 ![Ctrl + P content plugin](https://i.imgur.com/8xwGXw4.png)
 
