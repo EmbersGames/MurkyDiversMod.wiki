@@ -1,9 +1,9 @@
 # Getting Started
 ## Prerequisites
-* Unreal Engine 5.3 installed on your system.
+* Unreal Engine 5.5 installed on your system.
 * Python 3.x installed on your system.
 * Git LFS (Large File Storage) installed, which is required for handling large binary assets. To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools.
-* To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools. For guidance, you can refer to [Setting Up Visual Studio Development Environment](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.3). [Wiki-Visual Studio Installer](https://github.com/EmbersGames/MurkyDiversMod/wiki/Visual-Studio-2022-Setup-for-Unreal-Engine-Projects)
+* To compile the project, ensure that Visual Studio is set up for Unreal Engine development with the necessary C++ tools. For guidance, you can refer to [Setting Up Visual Studio Development Environment](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.5). [Wiki-Visual Studio Installer](https://github.com/EmbersGames/MurkyDiversMod/wiki/Visual-Studio-2022-Setup-for-Unreal-Engine-Projects)
 * To create the necessarry compile file, right clic on the `.uproject` and `Generate Visual Studio Porject File`
 
 ![generate project file](https://i.imgur.com/ZWc1m1D.png)
@@ -31,11 +31,11 @@ Please check that you have a folder with your mod's name inside the Plugins dire
 
 
 ```
-py ./mod_setup.py set-env -m “Path/To/Murky/Divers/Install” -u "Path/To/UE5.3/"
+py ./mod_setup.py set-env -m “Path/To/Murky/Divers/Install” -u "Path/To/UE5.5/"
 ```
 -m (Murky Divers Path): This should point to the main install folder of Murky Divers, typically: `C:\Program Files (x86)\Steam\steamapps\common\Murky Divers`
 
--u (Unreal Engine 5.3 Path): This should be your local UE 5.3 installation directory, for example: `C:\Program Files\Epic Games\UE_5.3`
+-u (Unreal Engine 5.5 Path): This should be your local UE 5.5 installation directory, for example: `C:\Program Files\Epic Games\UE_5.5`
 
 Once these paths are set, the scripts will know where to locate the game and the engine for building and packaging your mod.
 
